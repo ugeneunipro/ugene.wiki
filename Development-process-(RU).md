@@ -48,7 +48,7 @@ git push origin master //отправляем изменения на серве
 ```
 git checkout -b release-1.22.0 master
 ```
-Меняем версию в исходном коде(у нас пока её нет) и коммитим изменения:
+Меняем версию в исходном коде (ugene_version.pri) и коммитим изменения:
 ```
 git commit -a -m "Bumped version number to 1.22.0"
 ```
