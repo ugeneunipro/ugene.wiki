@@ -48,7 +48,7 @@ git push origin master //отправляем изменения на серве
 ```
 git checkout -b release-1.22.0 master
 ```
-Меняем версию в исходном коде (ugene_version.pri) и коммитим изменения:
+Скачиваем предыдущую версию с ugene.net и запоминаем версию текущего дистрибутива. Если нужно то меняем версию в исходном коде (ugene_version.pri) и коммитим изменения:
 ```
 git commit -a -m "Bumped version number to 1.22.0"
 ```
