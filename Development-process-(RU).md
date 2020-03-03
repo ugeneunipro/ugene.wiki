@@ -48,6 +48,8 @@ git push origin master //отправляем изменения на серве
 ```
 git checkout -b release-1.22.0 master
 ```
+Из файла **src/ugene_version.pri** удаляем постфикс **-dev** - если этого не сделать, то некоторые скрипты могут работать некорректно.
+
 Скачиваем предыдущую версию с ugene.net и запоминаем версию текущего дистрибутива. Если нужно то меняем версию в исходном коде (ugene_version.pri) и коммитим изменения:
 ```
 git commit -a -m "Bumped version number to 1.22.0"
@@ -81,6 +83,8 @@ git checkout -b hotfix-1.22.1 release
 ```
 git commit -a -m "Bumped version number to 1.22.1"
 ```
+Так же как и обыным релизом, из файла **src/ugene_version.pri** удаляем постфикс **-dev**.
+
 Правим баг и коммитим:
 ```
 git commit -m "Fixed severe production problem"
