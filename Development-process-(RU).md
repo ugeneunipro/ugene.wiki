@@ -1,4 +1,4 @@
-#Работа с git в UGENE
+### Работа с git в UGENE
 > это скорее памятка по работе с git, чем полное руководство по процессу разработки
 
 В связи с использованием git, предлагается использовать и рекомендуемый ими подход разработки. (Здесь есть хорошее описание: http://nvie.com/posts/a-successful-git-branching-model/)
@@ -59,14 +59,12 @@ git commit -a -m "Bumped version number to 1.22.0"
 git checkout release //переключаемся на стабильную ветку
 git merge --no-ff release-0.2 //сливаем изменения в стабильную ветку
 git tag -a 0.2 //выставляем тег с номером версии
-git push origin --tags //заливаем изменения на сервер
+git push origin --tags //заливаем тэги на сервер
+git push //Заливаем изменения на сервер
 ```
 Теперь надо залить эти же изменения из релизной ветки в ветку разработки:
-```
-git checkout master //переключаемся на ветку разработки
-git merge --no-ff release-0.2 //сливаем свои изменения с веткой разработки
-git branch -d release-0.2 //удаляем уже ненужную ветку
-```
+
+Идем на страницу [ugene](https://github.com/ugeneunipro/ugene) в GitHub и создаем Pull Request по вливанию ветки release-0.2 в ветку master. Дождитесь approve от codeowner'ов. Слейте ветки, удалите ветку release-0.2. Теперь нужно поправить файл src/ugene_vesrions.pri - указатьтам нужную версию и выставить постфикс '-dev'.
 ### Hotfix
 - Делается с ветки: `release`
 - Должна влиться в ветки: `master` и `release`
