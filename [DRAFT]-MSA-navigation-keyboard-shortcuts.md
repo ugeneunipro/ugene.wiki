@@ -1,22 +1,31 @@
 ### Current MSA (single line view)
 
-1. Left, Right, Up, Down - move selection  
+1. Left, Right, Up, Down - move selection with scroll
    * Ctrl - left/right by page, selection is not changed  
    * Shift - change selection and without scroll (some part of the selection may be hided)
    * Ctrl + Shift - scroll up/down by page, selection is not changed
 1. Home, End - scroll to begin/end horizontally, selection is not changed
-   * Ctrl - this modifier ignored
+   * Ctrl - this modifier is ignored
    * Shift - scroll to begin/end vertically, selection is not changed
-   * Ctrl + Shift - Ctrl modifier ignored
+   * Ctrl + Shift - Ctrl modifier is ignored
 1. PgUp, PgDown - just scroll by page left/right
-   * Ctrl - this modifier ignored
+   * Ctrl - this modifier is ignored
    * Shift - just scroll by page up/down
-   * Ctrl + Shift - disabled (no scroll)
+   * Ctrl + Shift - Ctrl modifier is ignored
 1. Delete - delete selection
+   * Ctrl - this modifier is ignored
+   * Shift - open dialog
+   * Ctrl + Shift - disabled
 1. Backspace - delete gaps preceding selection, but not more than selection width  
    * Ctrl - delete gaps preceding selection with width 1
-1. Insert, Space - insert gaps before selection, width is selection width  
+1. Space - insert gaps before selection, gaps width is selection width  
    * Ctrl - insert gaps width 1 before selection
+   * Shift - insert gaps before selection, gaps width is selection width, selection changed to inserted gaps
+   * Ctrl + Shift - insert gaps width 1 before selection (Shift is ignored)
+1. Insert - insert gaps before selection, gaps width is selection width 
+   * Ctrl - insert gaps width 1 before selection 
+   * Shift - clipboard paste
+   * Ctrl + Shift - clipboard paste (Ctrl is ignored)
 1. Escape - clear selection
 
 Notes:  
