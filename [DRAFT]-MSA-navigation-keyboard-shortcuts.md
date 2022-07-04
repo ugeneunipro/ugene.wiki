@@ -2,7 +2,7 @@
 
 1. Left, Right, Up, Down - move selection  
    * Ctrl - left/right by page, selection is not changed  
-   * Shift - change selection and may scroll  
+   * Shift - change selection and without scroll (some part of the selection may be hided)
    * Ctrl + Shift - Ctrl modifier ignored
 1. Home, End - scroll to begin/end horizontally, selection is not changed
    * Ctrl - this modifier ignored
