@@ -39,3 +39,18 @@ Notes:
   * Shift - selection is expanded during navigation
   * Ctrl + Shift - selection is expanded during navigation
 * On Windows some keys combination work different vs. Linux
+
+### Multiline mode
+
+We have two choices:
+1. I suggest to add transparent vertical moving of the selection, i.e. enable moving selection from line to line vertically
+1. Don't change selection moving, but anyway add vertical scrolling by the keyboard
+
+### Some suggestions
+
+We have some different choices for the next development
+1. Don't change anything
+1. Make keyboard shortcuts like in the popular texteditors (Word, Notepad++, ...)
+1. Investigate other popular applications shortcuts and make the same behavior  
+1. Ask users what they wants
+
