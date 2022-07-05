@@ -1,4 +1,4 @@
-### Current MSA (single line view)
+### Current MSA (single line view, Linux)
 
 1. Left, Right, Up, Down - move selection with scroll
    * Ctrl - left/right by page, selection is not changed  
