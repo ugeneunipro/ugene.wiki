@@ -51,6 +51,6 @@ We have two choices:
 We have some different choices for the next development
 1. Don't change anything
 1. Make keyboard shortcuts like in the popular texteditors (Word, Notepad++, ...)
-1. Investigate other popular applications shortcuts and make the same behavior  
+1. Investigate other popular MSA applications and make the same keyboard shortcuts behavior  
 1. Ask users what they wants
 
