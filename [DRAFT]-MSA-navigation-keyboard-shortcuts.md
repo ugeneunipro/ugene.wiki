@@ -38,4 +38,4 @@ Notes:
       * Ctrl - different in different editors, selection may be changed
   * Shift - selection is expanded during navigation
   * Ctrl + Shift - selection is expanded during navigation
-
+* On Windows some keys combination work different vs. Linux
